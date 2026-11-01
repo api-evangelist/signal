@@ -1,4 +1,4 @@
-# Signal (signal)
+# Signal
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,176 +66,196 @@
 
 Signal is a privacy-focused messaging platform that provides end-to-end encrypted communication through open-source applications on mobile and desktop. Their developer ecosystem centers around the open-source Signal Protocol, client SDKs, and server infrastructure, enabling developers to study, audit, and integrate secure messaging capabilities. The Signal Protocol is the most widely deployed end-to-end encryption protocol in the world, used by Signal, WhatsApp, Google Messages, and other platforms.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/signal/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/signal/refs/heads/main/apis.yml)
+**Areas:** Encryption · Messaging · Security · Cryptography · Open Source · Privacy · Real-Time
 
-## Scope
+## Signal on APIs.io
 
-- **Position:** Consuming
-- **Access:** 3rd-Party
+Everything profiled for Signal is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/signal/](https://apis.io/providers/signal/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (14)
 
-- Encryption
-- Messaging
-- Security
-- Cryptography
-- Open Source
-- Privacy
+- [Signal Protocol Specifications](https://apis.io/apis/signal/signal-protocol-specifications/) — The Signal Protocol Specifications define the core cryptographic protocols that underpin Signal's end-to-end encrypted messaging. These include the X3DH…
+- [Signal libsignal SDK](https://apis.io/apis/signal/signal-libsignal-sdk/) — The libsignal SDK provides platform-agnostic APIs used by the official Signal clients and server. It implements the Signal Protocol including the Double…
+- [Signal Android SDK](https://apis.io/apis/signal/signal-android-sdk/) — Signal-Android is the open-source Android client for the Signal encrypted messaging platform. It provides the full messaging experience including end-to-end…
+- [Signal iOS SDK](https://apis.io/apis/signal/signal-ios-sdk/) — Signal-iOS is the open-source iOS client for the Signal encrypted messaging platform. It delivers end-to-end encrypted messaging, voice calls, video calls,…
+- [Signal Desktop SDK](https://apis.io/apis/signal/signal-desktop-sdk/) — Signal-Desktop is the open-source desktop client for the Signal encrypted messaging platform, built with Electron and TypeScript. It provides end-to-end…
+- [Signal Accounts API](https://apis.io/apis/signal/signal-accounts-api/) — Account management endpoints for configuring account settings, managing capabilities, and account lifecycle operations.
+- [Signal Attachments API](https://apis.io/apis/signal/signal-attachments-api/) — Attachment handling endpoints for uploading and downloading media files associated with messages.
+- [Signal Certificates API](https://apis.io/apis/signal/signal-certificates-api/) — Certificate endpoints for retrieving delivery certificates used in sealed sender message delivery.
+- [Signal Devices API](https://apis.io/apis/signal/signal-devices-api/) — Device management endpoints for linking, unlinking, and managing devices associated with a Signal account.
+- [Signal Keys API](https://apis.io/apis/signal/signal-keys-api/) — Pre-key bundle management endpoints for uploading and retrieving public key material used in the Signal Protocol key exchange.
+- [Signal Messages API](https://apis.io/apis/signal/signal-messages-api/) — Message sending and receiving endpoints for delivering encrypted messages between Signal users.
+- [Signal Profiles API](https://apis.io/apis/signal/signal-profiles-api/) — Profile management endpoints for setting and retrieving user profile information including names, avatars, and capabilities.
+- [Signal Registration API](https://apis.io/apis/signal/signal-registration-api/) — Account registration endpoints for creating new Signal accounts via phone number verification.
+- [Signal Stickers API](https://apis.io/apis/signal/signal-stickers-api/) — Sticker pack management endpoints for uploading and retrieving sticker packs.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-03-20
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### AsyncAPI (1)
 
-### Signal Protocol Specifications
+Event-driven and webhook contracts.
 
-The Signal Protocol Specifications define the core cryptographic protocols that underpin Signal's end-to-end encrypted messaging. These include the X3DH (Extended Triple Diffie-Hellman) key agreement protocol for establishing shared secrets between parties, the Double Ratchet Algorithm for deriving new encryption keys per message, the PQXDH (Post-Quantum Extended Diffie-Hellman) protocol for quantum-resistant key agreement, and XEdDSA for EdDSA-compatible signature schemes. These specifications are published independently so they can be adopted by other projects beyond Signal itself.
+- [Signal Server Real-Time Events](https://apis.io/asyncapis/signal/signal-server-asyncapi/)
 
-- **Human URL:** [https://signal.org/docs/](https://signal.org/docs/)
+#### Event channels (4)
 
-#### Tags
+Individual events and webhooks the provider emits.
 
-- Encryption
-- Messaging
-- Cryptography
-- Security
-- Protocols
+- [/push/apns](https://apis.io/channels/signal/push-apns/)
+- [/push/fcm](https://apis.io/channels/signal/push-fcm/)
+- [/v1/websocket](https://apis.io/channels/signal/v1-websocket/)
+- [/v1/websocket/provisioning](https://apis.io/channels/signal/v1-websocket-provisioning/)
 
-#### Properties
+#### Agentic access (1)
 
-- [Documentation](https://signal.org/docs/)
-- [Postman Collection](collections/signal-server.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/signal-server.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Which operations an agent can call, which act, and which need a human in the loop.
 
-### Signal libsignal SDK
+- [Signal Agentic Access](https://apis.io/agentic-access/signal/signal-agentic-access/)
 
-The libsignal SDK provides platform-agnostic APIs used by the official Signal clients and server. It implements the Signal Protocol including the Double Ratchet algorithm, as well as other cryptographic primitives such as AES-GCM encryption and zero-knowledge group functionality. The core implementations are written in Rust, with bindings exposed as Java, Swift, and TypeScript libraries.
+#### JSON Schema (1)
 
-- **Human URL:** [https://github.com/signalapp/libsignal](https://github.com/signalapp/libsignal)
+The data models the API reads and writes.
 
-#### Tags
+- [Signal Protocol Entities](https://apis.io/schemas/signal/signal-protocol-entities/)
 
-- SDK
-- Encryption
-- Cryptography
-- Java
-- Swift
-- TypeScript
-- Rust
+#### JSON Structure (1)
 
-#### Properties
+Data models expressed in JSON Structure.
 
-- [Git Hub](https://github.com/signalapp/libsignal)
-- [Documentation](https://github.com/signalapp/libsignal)
-- [Postman Collection](collections/signal-server.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/signal-server.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Signal Server Structure](https://apis.io/json-structure/signal/signal-server-structure/)
 
-### Signal Server
+#### JSON-LD (1)
 
-Signal-Server is the open-source server backend that supports the Signal Private Messenger applications on Android, Desktop, and iOS. Built as a Dropwizard application, it provides REST controllers for account management, message delivery, key distribution, and device provisioning, along with gRPC services and WebSocket endpoints for real-time communication. The server handles user registration, encrypted message routing, push notification delivery, and pre-key bundle management.
+Linked-data contexts for the provider's vocabulary.
 
-- **Human URL:** [https://github.com/signalapp/Signal-Server](https://github.com/signalapp/Signal-Server)
-- **Base URL:** `https://chat.signal.org`
+- [Signal Context](https://apis.io/jsonld/signal/signal-context/)
 
-#### Tags
+#### Vocabulary (1)
 
-- Messaging
-- Server
-- Backend
-- Encryption
-- Open Source
+The provider's domain terms, defined.
 
-#### Properties
+- [Signal Protocol Vocabulary](https://apis.io/vocabularies/signal/signal-vocabulary/)
 
-- [Git Hub](https://github.com/signalapp/Signal-Server)
-- [Documentation](https://github.com/signalapp/Signal-Server)
-- [OpenAPI](openapi/signal-server-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/signal-server.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/signal-server.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [AsyncAPI](asyncapi/signal-server-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
-- [Spectral Rules](rules/signal-rules.yml)
-- [Capabilities](capabilities/secure-messaging.yaml)
-- [JSON Schema](json-schema/signal-protocol-entities-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON-LD](json-ld/signal-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [Vocabulary](vocabulary/signal-vocabulary.yml)
+#### Examples (2)
 
-### Signal Android SDK
+Example requests and responses.
 
-Signal-Android is the open-source Android client for the Signal encrypted messaging platform. It provides the full messaging experience including end-to-end encrypted text messages, voice calls, video calls, group chats, and media sharing. The application integrates the libsignal protocol library for cryptographic operations and communicates with the Signal Server for message routing and delivery.
+- [Signal Get Account Identity Example](https://apis.io/examples/signal/signal-get-account-identity-example/)
+- [Signal List Devices Example](https://apis.io/examples/signal/signal-list-devices-example/)
 
-- **Human URL:** [https://github.com/signalapp/Signal-Android](https://github.com/signalapp/Signal-Android)
+#### Collections (10)
 
-#### Tags
+Postman and Open Collection request collections.
 
-- Android
-- Mobile
-- Messaging
-- Encryption
-- Open Source
+- [Signal Server Accounts API](https://apis.io/collections/signal/open-signal-accounts-api/)
+- [Signal Server Accounts Attachments API](https://apis.io/collections/signal/open-signal-attachments-api/)
+- [Signal Server Accounts Certificates API](https://apis.io/collections/signal/open-signal-certificates-api/)
+- [Signal Server Accounts Devices API](https://apis.io/collections/signal/open-signal-devices-api/)
+- [Signal Server Accounts Keys API](https://apis.io/collections/signal/open-signal-keys-api/)
+- [Signal Server Accounts Messages API](https://apis.io/collections/signal/open-signal-messages-api/)
+- [Signal Server Accounts Profiles API](https://apis.io/collections/signal/open-signal-profiles-api/)
+- [Signal Server Accounts Registration API](https://apis.io/collections/signal/open-signal-registration-api/)
+- [Signal Server API](https://apis.io/collections/signal/open-signal-server/)
+- [Signal Server Accounts Stickers API](https://apis.io/collections/signal/open-signal-stickers-api/)
 
-#### Properties
+#### Governance rules (3)
 
-- [Git Hub](https://github.com/signalapp/Signal-Android)
-- [Documentation](https://github.com/signalapp/Signal-Android)
-- [Postman Collection](collections/signal-server.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/signal-server.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Spectral rulesets for the provider's contracts.
 
-### Signal iOS SDK
+- [Signal — asyncapi rules](https://apis.io/rules/signal/signal-asyncapi-spectral-rules/)
+- [Signal — jsonschema rules](https://apis.io/rules/signal/signal-jsonschema-spectral-rules/)
+- [Signal API Rules](https://apis.io/rules/signal/signal-rules/)
 
-Signal-iOS is the open-source iOS client for the Signal encrypted messaging platform. It delivers end-to-end encrypted messaging, voice calls, video calls, and group communications on iPhone and iPad devices. The application uses the libsignal protocol library for all cryptographic operations and connects to the Signal Server infrastructure for message delivery and synchronization.
+#### Security (3)
 
-- **Human URL:** [https://github.com/signalapp/Signal-iOS](https://github.com/signalapp/Signal-iOS)
+Authentication, trust centre, and vulnerability disclosure.
 
-#### Tags
+- [Signal Authentication](https://apis.io/security/signal/signal-authentication/)
+- [Signal Domain Security](https://apis.io/security/signal/signal-domain-security/)
+- [Signal Vulnerability Disclosure](https://apis.io/security/signal/signal-vulnerability-disclosure/)
 
-- iOS
-- Mobile
-- Messaging
-- Encryption
-- Open Source
+#### Plans and pricing (1)
 
-#### Properties
+Published plans, tiers and prices.
 
-- [Git Hub](https://github.com/signalapp/Signal-iOS)
-- [Documentation](https://github.com/signalapp/Signal-iOS)
-- [Postman Collection](collections/signal-server.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/signal-server.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Signal Plans Pricing](https://apis.io/plans/signal/signal-plans-pricing/)
 
-### Signal Desktop SDK
+#### Rate limits (1)
 
-Signal-Desktop is the open-source desktop client for the Signal encrypted messaging platform, built with Electron and TypeScript. It provides end-to-end encrypted messaging, voice calls, video calls, and group communications on Windows, macOS, and Linux. The desktop client links to an existing Signal mobile account and synchronizes messages across devices.
+Published request limits.
 
-- **Human URL:** [https://github.com/signalapp/Signal-Desktop](https://github.com/signalapp/Signal-Desktop)
+- [Signal Rate Limits](https://apis.io/rate-limits/signal/signal-rate-limits/)
 
-#### Tags
+#### FinOps (1)
 
-- Desktop
-- Electron
-- Messaging
-- Encryption
-- Open Source
+What the API costs to run, by operation.
 
-#### Properties
+- [Signal Finops](https://apis.io/finops/signal/signal-finops/)
 
-- [Git Hub](https://github.com/signalapp/Signal-Desktop)
-- [Documentation](https://github.com/signalapp/Signal-Desktop)
-- [Postman Collection](collections/signal-server.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/signal-server.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+## Where to find this API
 
-## Common Properties
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [LinkedIn](https://www.linkedin.com/company/signal-messenger)
 - [Website](https://signal.org/)
 - [Documentation](https://signal.org/docs/)
-- [Blog](https://signal.org/blog/)
 - [Support](https://support.signal.org/)
-- [Terms of Service](https://signal.org/legal/)
-- [Privacy Policy](https://signal.org/legal/#privacy-policy)
-- [Git Hub](https://github.com/signalapp)
+- [Blog](https://signal.org/blog/)
+- [Terms of service](https://signal.org/legal/)
+- [Privacy policy](https://signal.org/legal/#privacy-policy)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 41.4** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 68.6 |
+| Contract governance | 27.3 |
+| Operational transparency | 21.1 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 26.3 |
+
+**Agent readiness 20.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | derived (partial credit) |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/signal/](https://apis.io/providers/signal/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Signal: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/signal/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
