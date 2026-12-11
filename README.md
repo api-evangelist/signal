@@ -160,6 +160,20 @@ Postman and Open Collection request collections.
 - [Signal Server API](https://apis.io/collections/signal/open-signal-server/)
 - [Signal Server Accounts Stickers API](https://apis.io/collections/signal/open-signal-stickers-api/)
 
+#### Overlays (9)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Signal Accounts Api Phrasing Overlay](https://apis.io/overlays/signal/signal-accounts-api-phrasing-overlay/)
+- [Signal Attachments Api Phrasing Overlay](https://apis.io/overlays/signal/signal-attachments-api-phrasing-overlay/)
+- [Signal Certificates Api Phrasing Overlay](https://apis.io/overlays/signal/signal-certificates-api-phrasing-overlay/)
+- [Signal Devices Api Phrasing Overlay](https://apis.io/overlays/signal/signal-devices-api-phrasing-overlay/)
+- [Signal Keys Api Phrasing Overlay](https://apis.io/overlays/signal/signal-keys-api-phrasing-overlay/)
+- [Signal Messages Api Phrasing Overlay](https://apis.io/overlays/signal/signal-messages-api-phrasing-overlay/)
+- [Signal Profiles Api Phrasing Overlay](https://apis.io/overlays/signal/signal-profiles-api-phrasing-overlay/)
+- [Signal Registration Api Phrasing Overlay](https://apis.io/overlays/signal/signal-registration-api-phrasing-overlay/)
+- [Signal Stickers Api Phrasing Overlay](https://apis.io/overlays/signal/signal-stickers-api-phrasing-overlay/)
+
 #### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
@@ -207,18 +221,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 41.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 43.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 68.6 |
+| Contract quality | 70.4 |
 | Contract governance | 27.3 |
-| Operational transparency | 21.1 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 26.3 |
+| Access clarity | 36.2 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 20.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -231,7 +245,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -243,6 +257,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
